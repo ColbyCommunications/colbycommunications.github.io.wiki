@@ -1,1 +1,1 @@
-# Welcome to the online developer documentation repository for Colby College!
+**Welcome to the online developer documentation repository for Colby College!**
