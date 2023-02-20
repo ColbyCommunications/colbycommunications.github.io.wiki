@@ -1,1 +1,1 @@
-Welcome to the colbycommunications.github.io wiki!
+# Welcome to the online developer documentation repository for Colby College!
