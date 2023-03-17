@@ -34,3 +34,64 @@ Look [here](https://github.com/ColbyCommunications/move-material-icons) for the 
 
 ## Find/Replace on a Large File with sed
 `sed -i'' -e 's/https:\/\/[URL to be replaced]/https:\/\/[new URL]/g' sql_file.sql`
+
+## Commencement Live Steams
+We need to load test commencement to make sure the site can handle as much traffic we expect and more. We do this using Locust, a python-based load testing tool.
+
+### Embed codes and Site Changes
+
+It is important to add the embed codes before caching everything through Cloudflare. Otherwise, you'll need to manually purge the cache. Once everything is cached through Cloudflare, upon all future changes, the cache will need to be purged.
+
+### Cloudflare Settings
+
+![](https://drive.google.com/uc?export=view&id=18aX2kIrldMksbg-hgZogkl3MgyPs_UpV)
+
+### Load Testing
+
+We need to schedule a test with ITS, where they start the livestream and we can then run the load test.
+
+Here's an example of a locust test:
+
+```
+import time
+from locust import HttpUser, task, between, constant
+
+class QuickstartUser(HttpUser):
+	wait_time = constant(1200)
+
+	@task(1)
+	def homepage(self):
+		home_res = self.client.get("/")
+
+	@task(2)
+	def somepage(self):
+		self.client.get("/some/page")
+```
+
+&#x20;To run the test, do:
+
+```
+locust -f test.py
+```
+
+If you experience any slowness on your local machine that skew the numbers, you may need to run a bunch of workers. In that case, run a few different tabs in your terminal and have one be the master thread:
+
+```
+locust -f test.py --master
+```
+
+and the others be the workers:
+
+```
+locust -f test.py --worker
+```
+
+When prompted, enter in the site and load details in the browser. We usually try to shoot for **10000** users with **20 coming online every second**. That should emulate a ton of users all logging on over 10 minutes before an event.
+
+### Interpreting the Results
+
+With Cloudflare, the response time should never really take over 1 second, 2 seconds at maximum. If you see a spike, chances are something is wrong with how the site is caching.
+
+### The Day Of
+
+There are only two things to monitor the day of the event. The first is the Cloudflare caching performance: [https://dash.cloudflare.com/76a824499a623fd5be973fcaa4b88432/colby.edu/caching?time-window=30](https://dash.cloudflare.com/76a824499a623fd5be973fcaa4b88432/colby.edu/caching?time-window=30), the second is the live analytics in SiteImprove. Both should give you a clear picture of what is happening and how many users are coming online and when.
