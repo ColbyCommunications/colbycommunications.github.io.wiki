@@ -116,5 +116,3 @@ If this is a new site you are building, without an existing Platform presence, y
 4. Add new site to Google Search Console
 5. Add a new site in SiteImprove and add analytics script to site through Header/Footer plugin
 
-### Redirects
-Put in place any redirects into .htaccess.
