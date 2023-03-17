@@ -31,3 +31,6 @@ Unfortunately, this is a multistep process. I'll leave the final files as downlo
 4. Upload new icon set previously downloaded from Icomoon
 
 Look [here](https://github.com/ColbyCommunications/move-material-icons) for the move_material_svgs.sh script.
+
+## Find/Replace on a Large File with sed
+`sed -i'' -e 's/https:\/\/[URL to be replaced]/https:\/\/[new URL]/g' sql_file.sql`
