@@ -9,3 +9,29 @@ When running Composer, a composer.lock file will either be created or updated in
 Premium Wordpress plugins/themes are pulled in through our private Satis repository, https://satis.colby.edu/, via composer. If we pay for a new premium plugin or theme, that code will need to be committed to our Github account in a new private repo along with a new composer.json file and a git tag matching the version of the code you downloaded.
 
 For example, see this repo: https://github.com/ColbyCommunications/advanced-custom-fields-pro
+
+## Working with Lando
+In order to work with Lando, you’ll need to first install Docker on your machine. Check [here](https://docs.docker.com/desktop/install/mac-install/) for the installation instructions for Mac.
+
+For Lando installation instructions, check [these docs](https://docs.lando.dev/getting-started/installation.html).
+
+### Running Wordpress Locally
+After cloning a Colby site repo, and running `composer update`, you’ll then run `lando start` to spin up the local environment.
+
+You’ll want to make sure you have a fresh database from the Platform.sh project and also at least some of the images from the /uploads directory to get started.
+
+* To download the latest database from Platform.sh, run `platform db:dump`
+* To download the latest /uploads, run `platform mount:download --mount="web/wp-content/uploads" --target="web/wp-content/uploads"`
+
+To import a database into Lando, run `lando db-import [filename].sql` after the environment has been started.
+
+The `lando start` command will generate some urls. Click on the secure URL that takes the format `[sitename].lndo.site` to see your locally deployed site.
+
+### Making Changes to Code
+The Colby dependencies that Composer pulls in, plugins and/or themes, can be changed right in the in the site repo file tree. In fact, these are all git-enabled, so changes can be made and pushed to their respective repositories.
+
+For example, if I have cloned the `colby-site repo` and I need to make changes to the `colby-college-theme`, I can just `cd` into `web/wp-content/themes/colby-college-theme` and make my changes there. Then I can simply commit/push my changes to the `colby-college-theme` repo right from there.
+
+### Pulling In Changes to Dependency Code
+If you’ve made changes to a Colby plugin or theme and want to push to Platform.sh, you’ll need to run `composer update "colbycommunications/*"` in your terminal inside the site repo root and push the updated composer.lock file.
+
