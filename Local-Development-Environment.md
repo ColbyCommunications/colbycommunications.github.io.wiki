@@ -11,7 +11,7 @@ Premium Wordpress plugins/themes are pulled in through our private Satis reposit
 For example, see this repo: https://github.com/ColbyCommunications/advanced-custom-fields-pro
 
 ## Working with Lando
-In order to work with Lando, you’ll need to first install Docker on your machine. Check [here](https://docs.docker.com/desktop/install/mac-install/) for the installation instructions for Mac.
+In order to work with Lando, you’ll need to first install [Node.js](https://nodejs.org/en/download) and [Docker](https://docs.docker.com/desktop/install/mac-install/) on your machine.
 
 For Lando installation instructions, check [these docs](https://docs.lando.dev/getting-started/installation.html).
 
@@ -34,4 +34,7 @@ For example, if I have cloned the `colby-site repo` and I need to make changes t
 
 ### Pulling In Changes to Dependency Code
 If you’ve made changes to a Colby plugin or theme and want to push to Platform.sh, you’ll need to run `composer update "colbycommunications/*"` in your terminal inside the site repo root and push the updated composer.lock file.
+
+### Rebuilding
+If you change anything about the lando environment, ie `.lando.yaml` or `lando.env` you'll need to run the following command to see the changes:`lando rebuild -y`
 
