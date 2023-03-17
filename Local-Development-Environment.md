@@ -38,3 +38,8 @@ If you’ve made changes to a Colby plugin or theme and want to push to Platform
 ### Rebuilding
 If you change anything about the lando environment, ie `.lando.yaml` or `lando.env` you'll need to run the following command to see the changes:`lando rebuild -y`
 
+### Running A Find and Replace on Production Domains
+Then run a command like below:\
+`$ wp search-replace 'https://some-prod-site.edu' 'https://some.lndo.site' --all-tables`
+
+
