@@ -126,4 +126,4 @@ Put in place any redirects into .htaccess.
 mysql -h database.internal -P 3306 -u user main
 ```
 ### Importing a SQL Dump
-Locally, from a Platform.sh project directory run `platform sql < [file].sql.
+Locally, from a Platform.sh project directory run `platform sql < [file].sql`.
