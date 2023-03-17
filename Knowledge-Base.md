@@ -95,3 +95,10 @@ With Cloudflare, the response time should never really take over 1 second, 2 sec
 ### The Day Of
 
 There are only two things to monitor the day of the event. The first is the Cloudflare caching performance: [https://dash.cloudflare.com/76a824499a623fd5be973fcaa4b88432/colby.edu/caching?time-window=30](https://dash.cloudflare.com/76a824499a623fd5be973fcaa4b88432/colby.edu/caching?time-window=30), the second is the live analytics in SiteImprove. Both should give you a clear picture of what is happening and how many users are coming online and when.
+
+## Accessing the DB in Platform.sh
+```
+mysql -h database.internal -P 3306 -u user main
+```
+## Importing a SQL Dump
+Locally, from a Platform.sh project directory run `platform sql < [file].sql`.
