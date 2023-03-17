@@ -83,13 +83,13 @@ After editing the final file, the final step is to rebuild Lando.\
 
 If this is a new site you are building, without an existing Platform presence, you can answer `n` to the Platform setup question for now to skip it. Once this is done, you should have a functioning sub-directory multisite running locally in Lando.
 
-### Going Live
-#### Launch Process
-##### Notify ITS Sysadmins
+## Going Live
+
+### Notify ITS Sysadmins
 1. In terminal inside the Platform.sh project run `platform environment:info edge_hostname`
 2. Take the output and send an email to support-sysadmins@colby.edu notifying ITS that a new DNS CNAME needs to be added
  
-##### Cloudflare
+### Cloudflare
 1. Once ITS does the DNS and adds the site to Cloudflare, add domain to Platform.sh in the console
 2. Add CF minted certs to Platform.sh through the console (talk to Keith or Brandon for these)
 3. Create a `pki-validation` folder in the root of the project
@@ -97,40 +97,33 @@ If this is a new site you are building, without an existing Platform presence, y
 5. Wait for CF validation
 6. Verify that content is hitting CF cache
 
-##### Okta
+### Okta
 1. Turn on WP SAML Auth plugin the new site
 2. ITS should provide the Wordpress Okta configuration
 3. Take the cert provided by ITS, create an `okta` folder in the root of the project and place the cert in it
 4. Then run `platform mount:upload --mount web/wp-content/okta --source ./okta`
 5. Enter the rest of the information provided into `/wp/wp-admin/options-general.php?page=wp-saml-auth-settings`
 
-##### Database Cleanup
+### Database Cleanup
 1. If using Elementor, go to `/wp/wp-admin/admin.php?page=elementor-tools#tab-replace_url` to replace the dev domain with the new production domain.
 2. If not using Elementor, ssh into the project and run a find and replace with the WP CLI, for example:\
 `wp search-replace 'https://master-7rqtwti-vzguznjotqfs2.us-2.platformsh.site' 'https://news.colby.edu' wp_posts wp_postmeta --skip-columns=guid --dry-run`
 
-##### Finishing Up
+### Finishing Up
 1. Change Wordpress Timezone setting to New York.
 2. Let Platform.sh support know that they need to enable "High SLA" for the new site
 3. Have Platform.sh open up site for uncached Intermapper monitoring
 4. Add new site to Google Search Console
 5. Add a new site in SiteImprove and add analytics script to site through Header/Footer plugin
 
-##### Redirects
+### Redirects
 Put in place any redirects into .htaccess.
 
-### Common Procedures
-#### WP CLI Replace Hostname
-```
-wp search-replace 'https://goldfarbcenter.colby.edu' 'https://dev-54ta5gq-goldfarbcenter.dev.colby.edu' wp_posts wp_postmeta --skip-columns=guid
-```
+## Common Procedures
 
-#### Accessing the DB in Platform.sh
+### Accessing the DB in Platform.sh
 ```
 mysql -h database.internal -P 3306 -u user main
 ```
-
-#### Importing a SQL Dump
-```
-mysql -h database.internal -P 3306 -u user main < /path/to/file.sql
-```
+### Importing a SQL Dump
+Locally, from a Platform.sh project directory run `platform sql < [file].sql.
