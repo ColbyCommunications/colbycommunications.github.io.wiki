@@ -42,7 +42,7 @@ For our web development process, there are some general tools that every Colby d
 
 ### Version Control
 #### Git/GitHub
-Git comes pre installed on Mac computers. If you would like to install git through something like homebrew, you can follow the instructions [here](https://gist.github.com/derhuerst/1b15ff4652a867391f03).
+Git comes pre installed on Mac computers. If you would like to install git through something like homebrew, you can follow the instructions [here](https://drive.google.com/uc?export=view&id=1s_9VTD7F9GGeNpcNZvX_754ok8PBwoqD).
 
 ### Dependency Management
 #### Composer
@@ -283,7 +283,7 @@ It is essential to include code review, testing and QA into our workflow to prod
 Each new feature or significant change warrants a new feature branch and subsequent pull request
 
 ### Unit Tests vs. Integration Tests vs. End-to-End Tests
-![image](https://user-images.githubusercontent.com/55949483/220402514-9b333080-84a9-48db-af25-a897affa5a0d.png)
+![image](https://drive.google.com/uc?export=view&id=1t32fthxOhXzLpxZlkQHzFZ7qTBcWcF79)
 
 ### Accessibility Checker: Axe or SiteImprove
 We are committed to writing accessible code. One way we can check our code against accessibility standards is to run accessibility audits. The standard tools chosen for this is Axe by Deque or SiteImprove Chrome plugins. You can find these in the Chrome extension store:
