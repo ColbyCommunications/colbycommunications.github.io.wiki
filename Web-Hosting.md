@@ -18,4 +18,4 @@ SquareSpace is used for highly visual, high impact sites with very tight timelin
 
 ## Flow Chart Diagram
 
-![image](https://user-images.githubusercontent.com/55949483/220154240-551c64e9-e54a-4f6d-bde8-9d136bf49a30.png)
+![image](https://drive.google.com/uc?export=view&id=19sVgfZHZoAOHSHMJBX3ACuatu_eUq0gj)
