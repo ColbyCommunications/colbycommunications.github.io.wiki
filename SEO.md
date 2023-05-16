@@ -24,7 +24,7 @@ Example:
     </head>
 ```
 
-### Title Tags
+### Meta Title
 Title tags, also known as the HTML title element `<title>`, are an essential component of SEO. They define the title of a webpage and appear as the clickable headline in search engine results pages (SERPs) and browser tabs. Title tags play a crucial role in both search engine optimization and user experience.
 
 Example:
