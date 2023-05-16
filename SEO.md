@@ -34,7 +34,7 @@ Example:
     </head>
 ```
 
-### Meta Description Tags
+### Meta Description Tag
 The meta description tag is an HTML element that provides a brief summary or description of the content on a webpage. Like all other meta tags it is included in the `<head>` section of an HTML document using the `<meta>` tag with the attribute `name="description"`. The meta description tag does not directly impact search engine rankings, but it plays a crucial role in search engine optimization and user engagement.
 
 Example:
