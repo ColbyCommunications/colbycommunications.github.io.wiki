@@ -98,6 +98,10 @@ Proper configuration and regular checks of the robots.txt file are essential to 
 ## Redirects
 ### Temporary vs Permanent Redirects
 
+## HTML Semantic Tags
+### HTML Semantic Tags for Structure
+### HTML Semantic Tags for Text
+
 ## Google Search Console
 
 ## Google Publisher Center
