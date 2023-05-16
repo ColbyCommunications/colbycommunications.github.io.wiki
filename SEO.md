@@ -14,7 +14,7 @@ Example:
     <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1">
-      <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+      <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       <title>Colby Becomes Steward of Two Historic Islands - Colby News</title>
       <meta name="description" content="Colby has become the new steward of Allen Island and Benner Island from the Up East Foundation and 
        the Wyeth Foundation for American Art." />
@@ -43,7 +43,21 @@ Example:
     </head>
 ```
 
+the `"content"` attribute specifies the actual content of the meta description. It is where you would provide the brief summary or description of the webpage's content. The content attribute should be filled with a concise and relevant description that accurately reflects the content of the page.
+
+
 ### Meta Robots
+The meta robots tag is an HTML element that allows you to communicate specific instructions to search engine crawlers. By using this tag, you can control whether a webpage should be indexed or excluded from search engine results `index` or `noindex`, and whether search engines should follow the links on the page or not `follow` or `nofollow`. These instructions help you manage how search engines interact with your webpage, influencing its visibility and indexing status. It provides a level of control over how search engines understand and handle your content.
+
+Example:
+```
+    <head>
+      <meta name="robots" content="noindex, nofollow"/>
+    </head>
+```
+
+### Canonical Tag
+
 ### Adding Meta Tags with Yoast
 
 ## Sitemaps
