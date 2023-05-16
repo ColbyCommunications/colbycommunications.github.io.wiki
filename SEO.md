@@ -95,8 +95,13 @@ Proper configuration and regular checks of the robots.txt file are essential to 
 
 ### How to Configure a Robots.txt File
 
-## Redirects
-### Temporary vs Permanent Redirects
+## URLS
+### Redirects
+#### Temporary vs Permanent Redirects
+#### Trailing Slash Mismatch
+### Crosslinking
+### Orphaned URLs
+### 404s
 
 ## HTML Semantic Tags
 ### HTML Semantic Tags for Structure
