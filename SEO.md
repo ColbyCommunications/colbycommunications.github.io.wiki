@@ -85,6 +85,7 @@ Example:
 
 ## Sitemaps
 ### XML Sitemaps
+#### Configuring XML Sitemaps with Yoast
 ### HTML Sitemaps
 
 ## Robots.txt
