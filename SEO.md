@@ -1,7 +1,7 @@
 ## SEO Plugins
 ### Yoast SEO & Yoast SEO Premium
-### About
-### Configuration
+#### About
+#### Configuration
 
 ## Sitemaps
 ### XML Sitemaps
