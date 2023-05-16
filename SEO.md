@@ -57,6 +57,14 @@ Example:
 ```
 
 ### Canonical Tag
+The canonical tag is an HTML element used to indicate the preferred version of a webpage when duplicate content exists. It helps search engines understand which version should be considered the primary one. By using the canonical tag, you can consolidate ranking signals, prevent penalties for duplicate content, and improve crawl efficiency. It is implemented with the `<link>` tag and the attribute `rel="canonical"`.
+
+Example:
+```
+    <head>
+      <link rel="canonical" href="https://news.colby.edu/story/colby-becomes-steward-of-two-historic-islands/" />
+    </head>
+```
 
 ### Adding Meta Tags with Yoast
 
