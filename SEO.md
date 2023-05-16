@@ -89,7 +89,7 @@ Example:
 ### HTML Sitemaps
 
 ## Robots.txt
-A robots.txt file is a text file placed in the root directory of a website that serves as a set of instructions for search engine crawlers. It tells search engines which pages or sections of the website they are allowed to crawl and index, and which ones should be excluded.
+A [robots.txt file](https://developers.google.com/search/docs/crawling-indexing/robots/intro) is a text file placed in the root directory of a website that serves as a set of instructions for search engine crawlers. It tells search engines which pages or sections of the website they are allowed to crawl and index, and which ones should be excluded.
 
 By specifying directives in the robots.txt file, website owners can control how search engines interact with their site. The file can be used to prevent crawling of sensitive or private information, exclude certain pages from search engine indexing, or manage crawl budget by prioritizing important content.
 
