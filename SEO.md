@@ -69,7 +69,7 @@ Example:
 ```
 
 ### Lang Attribute
-While not technically a meta tag, the `lang` HTML attribute is used to specify the language of the content within an HTML element. It is commonly applied to the `<html>` element to declare the primary language of the webpage, but can be applied to other elements like `<body>`, `<div>`, or any other HTML element that contains text.
+While not technically a meta tag, the `lang` HTML attribute is an important feature for SEO and Accessibility. It is used to specify the language of the content within an HTML element. It is commonly applied to the `<html>` element to declare the primary language of the webpage, but can be applied to other elements like `<body>`, `<div>`, or any other HTML element that contains text.
 
 The value of the lang attribute follows the language code format defined by the ISO 639-1 or ISO 639-2 standards, representing the language identifier. For example, `"en"` is used for English, `"es"` for Spanish, `"fr"` for French, and so on.
 
