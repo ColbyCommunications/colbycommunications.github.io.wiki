@@ -99,6 +99,7 @@ Proper configuration and regular checks of the robots.txt file are essential to 
 ### Redirects
 #### Temporary vs Permanent Redirects
 #### Trailing Slash Mismatch
+#### HTTP to HTTPS
 ### Crosslinking
 ### Orphaned URLs
 ### 404s
