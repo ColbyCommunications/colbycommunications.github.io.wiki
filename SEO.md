@@ -76,7 +76,10 @@ The value of the lang attribute follows the language code format defined by the 
 By including the lang attribute in HTML elements, you provide information to search engines, browsers, and assistive technologies about the language used in the content. This helps with language-specific processing, indexing, and accessibility.
 
 Example:
-
+```
+  <html lang="en-US">
+  </html>
+```
 
 ### Adding Meta Tags with Yoast
 
