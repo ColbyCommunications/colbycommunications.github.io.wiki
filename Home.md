@@ -1,6 +1,6 @@
 **Welcome to the online developer documentation repository for Colby College!**
 
-## Making Changes These Docs
+## Making Changes to These Docs
 You may make changes to these docs either through the GitHub UI or by cloning the wiki repo locally.
 
 ## Image Hosting for These Docs
