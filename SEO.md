@@ -32,6 +32,8 @@ It should also be set as a "must-use" plugin in the `composer.json` file as show
 ...
 ```
 
+#### Configuring Yoast
+Yoast configuration guides can be found [here](https://yoast.com/help/configuration-guide-for-yoast-seo/).
 
 ## Meta Tags
 HTML meta tags are snippets of code placed within the `<head>` section of an HTML document. They provide information about the webpage to search engines and web browsers. While meta tags have evolved over time, their role in SEO remains significant.
