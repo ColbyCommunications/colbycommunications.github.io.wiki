@@ -4,7 +4,34 @@ SEO plugins in WordPress are add-ons that enhance the functionality of your webs
 ### Yoast SEO & Yoast SEO Premium
 [Yoast SEO](https://yoast.com/) is a popular WordPress plugin that helps optimize websites for search engines. It provides a range of tools and features to improve on-page SEO, enhance website visibility, and increase organic traffic. Yoast SEO offers both free and premium versions, with the free version providing a robust set of features for basic SEO needs.
 
-#### How to Configure Yoast
+#### Installing Yoast
+
+The preferred method of installing Yoast SEO for Colby subdomains is through Composer and [Wordpress Packagist](https://wpackagist.org/). To add the package, require it in the `composer.json` file as shown:
+
+```
+{
+    "name": "colbycommunications/news-site",
+    "description": "Configuration project for the news.colby.edu site",
+    "type": "project",
+    "require": {
+        "wpackagist-plugin/wordpress-seo": "^19.3",
+...
+``` 
+It should also be set as a "must-use" plugin in the `composer.json` file as shown:
+
+```
+...
+    "extra": {
+        "wordpress-install-dir": "web/wp",
+        "installer-paths": {
+            "web/wp-content/mu-plugins/{$name}": [
+                "type:wordpress-muplugin",
+                "wpackagist-plugin/wordpress-seo",
+                "wpackagist-plugin/wp-search-with-algolia"
+            ],
+...
+```
+
 
 ## Meta Tags
 HTML meta tags are snippets of code placed within the `<head>` section of an HTML document. They provide information about the webpage to search engines and web browsers. While meta tags have evolved over time, their role in SEO remains significant.
@@ -22,6 +49,7 @@ Example:
        the Wyeth Foundation for American Art." />
       <link rel="canonical" href="https://news.colby.edu/story/colby-becomes-steward-of-two-historic-islands/" />
     </head>
+...
 ```
 
 ### Meta Title
