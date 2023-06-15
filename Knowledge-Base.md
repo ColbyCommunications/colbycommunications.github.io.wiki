@@ -111,3 +111,15 @@ Instructions:
 - Delete student accounts from Okta
 - Delete student accounts from Wordpress
 - Attribute all content to [webmaster@colby.edu](mailto:webmaster@colby.edu)
+
+## ChatGPT
+
+### Writing redirects from csv data
+
+```
+Write me a sample redirects block with two 301 redirects in routes.yml for the “type: upstream” for Platform.sh for the following data:
+
+To,From
+/foo,/bar
+/baz,https://www.colby.edu/
+```
