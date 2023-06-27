@@ -112,6 +112,9 @@ Instructions:
 - Delete student accounts from Wordpress
 - Attribute all content to [webmaster@colby.edu](mailto:webmaster@colby.edu)
 
+## Summer Refresh of the Course API for colby.edu
+ITS has a talend job that will do this automatically July 1st.
+
 ## ChatGPT
 
 ### Writing redirects from csv data
