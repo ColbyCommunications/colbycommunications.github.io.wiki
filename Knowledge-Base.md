@@ -115,6 +115,13 @@ Instructions:
 ## Summer Refresh of the Course API for colby.edu
 ITS has a talend job that will do this automatically July 1st.
 
+## How to Embed a Google Form
+1. Create Google Form and add questions
+2. Once done, under Settings, turn off "Restrict to users in Colby Apps and its trusted organizations"
+3. Click the Send button and select Embed
+4. Copy the embed code and paste it into your webpage.
+5. Continue to modify the form height and width, if necessary
+
 ## ChatGPT
 
 ### Writing redirects from csv data
