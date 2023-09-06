@@ -107,7 +107,7 @@ If this is a new site you are building, without an existing Platform presence, y
 ### Database Cleanup
 1. If using Elementor, go to `/wp/wp-admin/admin.php?page=elementor-tools#tab-replace_url` to replace the dev domain with the new production domain.
 2. If not using Elementor, ssh into the project and run a find and replace with the WP CLI, for example:\
-`wp search-replace 'https://master-7rqtwti-vzguznjotqfs2.us-2.platformsh.site' 'https://news.colby.edu' wp_posts wp_postmeta --skip-columns=guid --dry-run`
+`wp search-replace 'https://master-7rqtwti-vzguznjotqfs2.us-2.platformsh.site' 'https://news.colby.edu' --all-tables --dry-run`
 
 ### Finishing Up
 1. Change Wordpress Timezone setting to New York.
