@@ -112,8 +112,7 @@ If this is a new site you are building, without an existing Platform presence, y
 
 ### Finishing Up
 1. Change Wordpress Timezone setting to New York.
-2. Let Platform.sh support know that they need to enable "High SLA" for the new site
-3. Have Platform.sh open up site for uncached Intermapper monitoring
-4. Add new site to Google Search Console
-5. Add a new site in SiteImprove and add analytics script to site through Header/Footer plugin
+2. Let Platform.sh support know that they need to enable "High SLA" for the new site. They monitor the _healthcheck pages
+3. Add new site to Google Search Console
+4. Add a new site in SiteImprove and add analytics script to site through Header/Footer plugin
 
