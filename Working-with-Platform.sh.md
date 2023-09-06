@@ -103,6 +103,7 @@ If this is a new site you are building, without an existing Platform presence, y
 3. Take the cert provided by ITS, create an `okta` folder in the root of the project and place the cert in it
 4. Then run `platform mount:upload --mount web/wp-content/okta --source ./okta`
 5. Enter the rest of the information provided into `/wp/wp-admin/options-general.php?page=wp-saml-auth-settings`
+6. Change default role to Administrator. It may be Editor in some cases.
 
 ### Database Cleanup
 1. If using Elementor, go to `/wp/wp-admin/admin.php?page=elementor-tools#tab-replace_url` to replace the dev domain with the new production domain.
