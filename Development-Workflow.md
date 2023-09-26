@@ -94,9 +94,6 @@ We use [Lando](https://lando.dev/) for our local development of sites compatible
 #### Elementor
 [Elementor](https://elementor.com/) is a popular (perhaps the most popular) and extensible WP page builder.
 
-#### Jet Plugins for Elementor
-[JetPlugins](https://crocoblock.com/) is a collection of premium Elementor plugins.
-
 ### Logging and Monitoring
 #### Sentry.io
 [Sentry](https://sentry.io/) is the service we use to log browser javascript errors.
