@@ -122,5 +122,4 @@ If this is a new site you are building, without an existing Platform presence, y
 3. Install GIT LFS (large file storage) with `git lfs install;git lfs track "*.mp4";git lfs track "*.jpg";git lfs track "*.jpeg";git lfs track "*.png";git lfs track "*.pdf";git lfs track "*.sql"`
 4. Remove .sql from .gitignore
 5. Commit/push
-
-*If you still can't push because the .sql dump is too big, upload that file to a folder in COMMUNICATIONS > Content & Projects > Web Team Projects > Website Archive Databases folder
+6. Delete project from Platform.sh
