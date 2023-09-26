@@ -122,6 +122,53 @@ ITS has a talend job that will do this automatically July 1st.
 4. Copy the embed code and paste it into your webpage.
 5. Continue to modify the form height and width, if necessary
 
+## Colby.edu Parent/Child Theme Relationships
+
+### How to set up child theme JS
+1. Add parent components into a src/components.js file
+2. Add child components into a src/components.js file
+3. Change index.js in child to be:
+```
+import { createApp } from 'vue/dist/vue.esm-bundler';
+import mitt from 'mitt';
+import { $vfm, VueFinalModal, ModalsContainer } from 'vue-final-modal';
+import InstantSearch from 'vue-instantsearch/vue3/es';
+
+import './styles/styles.scss';
+
+const embeds = document.getElementsByClassName('embed');
+const mains = [];
+
+// Array that sweeps the document for all embed components and removes them
+Array.from(embeds).forEach((e) => {
+    const embedMain = e.getElementsByClassName('embed__main')[0];
+    mains.push(embedMain);
+    e.removeChild(embedMain);
+});
+
+const emitter = mitt();
+
+import baseComponents from '../../colby-college-theme/src/components.js';
+
+import childComponents from './components.js';
+
+const app = createApp({
+    components: Object.assign(baseComponents, childComponents),
+});
+
+app.config.globalProperties.emitter = emitter;
+app.use(InstantSearch);
+
+app.mount('#app');
+
+// Replace all embeds following Vue mounting
+for (let i = 0; i < embeds.length; i += 1) {
+    embeds[i].append(mains[i]);
+}
+
+export default app;
+```
+
 ## ChatGPT
 
 ### Writing redirects from csv data
@@ -132,4 +179,19 @@ Write me a sample redirects block with two 301 redirects in routes.yml for the â
 To,From
 /foo,/bar
 /baz,https://www.colby.edu/
+```
+4. Under the child themes config/webpack/webpack.base.js add 
+```
+resolve: {
+        alias: {
+            ...
+            vue: path.resolve('node_modules/vue'),
+        },
+    },
+```
+5. Dequeue both css and js from parent in child's functions.php
+```
+// remove parent
+wp_dequeue_style( 'hvh' );
+wp_dequeue_script( 'main' );
 ```
