@@ -116,3 +116,11 @@ If this is a new site you are building, without an existing Platform presence, y
 3. Add new site to Google Search Console
 4. Add a new site in SiteImprove and add analytics script to site through Header/Footer plugin
 
+## Sunsetting a Site
+1. Pull a Platform.sh DB and put it in a folder named `final_database`
+2. Pull the latest files and put them in a folder named `final_uploads`
+3. Install GIT LFS (large file storage) with `git lfs install;git lfs track "*.mp4";git lfs track "*.jpg";git lfs track "*.jpeg";git lfs track "*.png";git lfs track "*.pdf";git lfs track "*.sql"`
+4. Remove .sql from .gitignore
+5. Commit/push
+
+*If you still can't push because the .sql dump is too big, upload that file to a folder in COMMUNICATIONS > Content & Projects > Web Team Projects > Website Archive Databases folder
