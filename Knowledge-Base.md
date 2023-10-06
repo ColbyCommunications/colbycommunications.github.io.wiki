@@ -195,3 +195,11 @@ resolve: {
 wp_dequeue_style( 'hvh' );
 wp_dequeue_script( 'main' );
 ```
+
+## How to Create a Linked Calendar in Livewhale
+1. Create a new group in Livewhale if you haven't already
+2. Select that new group from the dropdown
+3. Create a new linked calendar by going to the URL: https://events.colby.edu/livewhale/?events_subscriptions
+4. In the top feel url field, you'll need to know what the EMS customer is called. For example, if the customer in EMS is called "Art" then the feed url would be `https://events.colby.edu/live/ems/events/group/Art#calendar_subscription`
+5. Click "Test Feed" in order to see if you've done it correctly
+6. Additionally, the EMS URL section below should match the format: `https://events.colby.edu/live/ems/events/group/[EMS customer name]` so for example: `https://events.colby.edu/live/ems/events/group/Art`
