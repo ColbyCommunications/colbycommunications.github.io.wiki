@@ -35,6 +35,9 @@ Look [here](https://github.com/ColbyCommunications/move-material-icons) for the 
 ## Find/Replace on a Large File with sed
 `sed -i'' -e 's/https:\/\/[URL to be replaced]/https:\/\/[new URL]/g' sql_file.sql`
 
+## Listing Filenames and Image Sizes in Linux
+`ls -1 | xargs -L1 identify -format "%f: %wx%h\n"`
+
 ## Commencement Live Steams
 We need to load test commencement to make sure the site can handle as much traffic we expect and more. We do this using Locust, a python-based load testing tool.
 
