@@ -206,3 +206,20 @@ wp_dequeue_script( 'main' );
 4. In the top feel url field, you'll need to know what the EMS customer is called. For example, if the customer in EMS is called "Art" then the feed url would be `https://events.colby.edu/live/ems/events/group/Art#calendar_subscription`
 5. Click "Test Feed" in order to see if you've done it correctly
 6. Additionally, the EMS URL section below should match the format: `https://events.colby.edu/live/ems/events/group/[EMS customer name]` so for example: `https://events.colby.edu/live/ems/events/group/Art`
+
+## List Folder Storage in Descending Order
+
+```
+du -sh -- */ | sort -rh
+ 15G	colby-site/
+6.4G	5-Year-Retrospective/
+4.8G	lunder-institute-site/
+4.5G	news-site/
+4.1G	truenorth/
+2.8G	darenorthward/
+2.6G	admissions-site/
+2.3G	libraries-site/
+2.2G	goldfarb-center-site/
+1.8G	small-town-jewish-life-site/
+1.8G	sandbox/
+```
