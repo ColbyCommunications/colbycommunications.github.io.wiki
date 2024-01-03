@@ -10,6 +10,12 @@ Premium Wordpress plugins/themes are pulled in through our private Satis reposit
 
 For example, see this repo: https://github.com/ColbyCommunications/advanced-custom-fields-pro
 
+### Updating a premium plugin to a new version
+1. Clone the plugin repo
+2. Remove all files, minus composer.json and .git, and replace them with the new files
+3. Commit the new files and tag with the new version of the plugin. You can usually get the version number from the Readme.
+4. Push to git and re-run satis build with "Run workflow" [here](https://github.com/ColbyCommunications/satis/actions/workflows/main.yml).
+
 ## Working with Lando
 In order to work with Lando, you’ll need to first install [Node.js](https://nodejs.org/en/download) and [Docker](https://docs.docker.com/desktop/install/mac-install/) on your machine.
 
