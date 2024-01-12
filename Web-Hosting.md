@@ -1,5 +1,3 @@
-The majority of public websites and WordPress hosting is on-premises, with the exception of a few sites. We are making a concerted effort to move our web environment to the cloud PaaS (Platform as a Service) with [platform.sh](https://platform.sh/). Using a cloud-based hosting solution allows the college to provide a consistent, highly available and responsive website experience to users.
-
 ## On-Premises Hosting
 
 Since all on-premises hosting is owned and managed by Colby's ITS department, all questions in regards to hosting should be routed through [ITS](https://www.colby.edu/its/).
