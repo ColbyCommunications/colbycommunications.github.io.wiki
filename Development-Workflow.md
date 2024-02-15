@@ -299,4 +299,19 @@ All features in development need to be tested by a QA person before release on o
 ### Git for Release
 When we need to release new features, we use git. For our on-premises WordPress sites, this means ssh'ing into the server and doing our release with a `git checkout [tag]`. We always use tags for production releases because a tag represents a snapshot in time, and someone can't unknowingly do a `git pull` by accident.
 
+## Visual Regression Testing
+
+**Visual Regression Testing** is a type of testing that focuses on identifying unintended visual changes in a web application's user interface (UI) or graphical elements. The goal is to detect any discrepancies or visual regressions between the current version of the UI and a baseline or reference version.
+
+For sites like News.colby.edu that are susceptible to markup changes caused by Wordpress version updates, we need to use visual regression testing to verify Wordpress blocks have not been broken or changed.
+
+### Testing with Percy and Puppeteer
+The current tool we use for visual regression testing is [Percy](https://www.browserstack.com/percy) in conjunction with [Puppeteer](https://github.com/percy/percy-puppeteer).
+
+
+
+
+
+
+
 
