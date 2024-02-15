@@ -172,17 +172,6 @@ for (let i = 0; i < embeds.length; i += 1) {
 export default app;
 ```
 
-## ChatGPT
-
-### Writing redirects from csv data
-
-```
-Write me a sample redirects block with two 301 redirects in routes.yml for the “type: upstream” for Platform.sh for the following data:
-
-To,From
-/foo,/bar
-/baz,https://www.colby.edu/
-```
 4. Under the child themes config/webpack/webpack.base.js add 
 ```
 resolve: {
@@ -197,6 +186,33 @@ resolve: {
 // remove parent
 wp_dequeue_style( 'hvh' );
 wp_dequeue_script( 'main' );
+```
+
+## ChatGPT
+
+### Writing redirects from csv data
+
+```
+Write me a sample redirects block with two 301 redirects in routes.yml for the “type: upstream” for Platform.sh for the following data:
+
+To,From
+/foo,/bar
+/baz,https://www.colby.edu/
+```
+### Removing duplicates from csv data
+
+```
+Given this CSV data: 
+"name,address,id
+brad walsh,25 Market St. Portland Maine,1
+ashley foo,45 Summer ave. FL,45
+brad walsh,25 Market St. Portland Maine,1
+igor plo,3445 acme dr. Seattle WA,19
+Summer Si,25 Market St. Portland Maine,456
+bradd walsh,25 Market St. Portland Maine,1
+brad walsh,25 Market St. Portland Maine,1"
+
+Remove all duplicates
 ```
 
 ## How to Create a Linked Calendar in Livewhale
