@@ -315,19 +315,19 @@ The current tool we use for visual regression testing is [Percy](https://www.bro
 * Script Structure
 * Running and Testing
 
-#### Installing Percy and Puppeteer
+**Installing Percy and Puppeteer**\
 Install the Percy/Puppeteer SDK in the project theme:
 ```
 $ npm install --save-dev @percy/cli @percy/puppeteer
 ```
 
-#### Optional Packages
+**Optional Packages**\
 Additional packages may be required to optimize the testing process. For example, lazy loaded images may not be captured in the screenshots unless the page is scrolled. We can install the [scroll-to-bottomjs](https://www.npmjs.com/package/scroll-to-bottomjs) package which will allow us to add scrolling with Puppeteer before the screenshots are taken.
 ```
 npm install scroll-to-bottomjs
 ```
 
-#### Configuration
+**Configuration**\
 Create a JavaScript file in the root of the theme or inside a tests folder. This is where we'll write a script for testing.
 
 
