@@ -303,10 +303,33 @@ When we need to release new features, we use git. For our on-premises WordPress 
 
 **Visual Regression Testing** is a type of testing that focuses on identifying unintended visual changes in a web application's user interface (UI) or graphical elements. The goal is to detect any discrepancies or visual regressions between the current version of the UI and a baseline or reference version.
 
-For sites like News.colby.edu that are susceptible to markup changes caused by Wordpress version updates, we need to use visual regression testing to verify Wordpress blocks have not been broken or changed.
+For sites like News.colby.edu that are susceptible to markup changes caused by Wordpress version updates, we need to use visual regression testing to verify Wordpress blocks have not been broken or changed. This process involves running a script that will take screenshots of specific web pages and then compare those screenshots to a set of reference images.
 
 ### Testing with Percy and Puppeteer
-The current tool we use for visual regression testing is [Percy](https://www.browserstack.com/percy) in conjunction with [Puppeteer](https://github.com/percy/percy-puppeteer).
+The current tool we use for visual regression testing is [Percy](https://www.browserstack.com/percy) in conjunction with [Puppeteer](https://github.com/percy/percy-puppeteer). Percy is BrowserStack tool, so we have access to it through our existing account.
+
+**Steps**
+* Installation
+* Optional Packages
+* Configuration
+* Script Structure
+* Running and Testing
+
+#### Installing Percy and Puppeteer
+Install the Percy/Puppeteer SDK in the project theme:
+```
+$ npm install --save-dev @percy/cli @percy/puppeteer
+```
+
+#### Optional Packages
+Additional packages may be required to optimize the testing process. For example, lazy loaded images may not be captured in the screenshots unless the page is scrolled. We can install the [scroll-to-bottomjs](https://www.npmjs.com/package/scroll-to-bottomjs) package which will allow us to add scrolling with Puppeteer before the screenshots are taken.
+```
+npm install scroll-to-bottomjs
+```
+
+#### Configuration
+Create a JavaScript file in the root of the theme or inside a tests folder. This is where we'll write a script for testing.
+
 
 
 
