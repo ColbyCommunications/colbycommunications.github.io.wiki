@@ -481,3 +481,11 @@ Finally, the last block of code is the test for the "Newsletter Page" and the en
 })();
 ```
 This block is similar to the previous two tests, except we don't pass any options to the `percySnapshot` method.
+
+**Running and Testing**
+
+Run the script with the following command:
+```
+npx percy exec -- node tests/percy.js
+```
+Make sure that the path matches for your file.
