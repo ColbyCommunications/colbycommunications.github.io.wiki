@@ -309,32 +309,175 @@ For sites like News.colby.edu that are susceptible to markup changes caused by W
 The current tool we use for visual regression testing is [Percy](https://www.browserstack.com/percy) in conjunction with [Puppeteer](https://github.com/percy/percy-puppeteer). Percy is BrowserStack tool, so we have access to it through our existing account.
 
 **Steps**
-* Installation
-* Optional Packages
+* Create a New Project in Percy
+* Install Packages
 * Configuration
 * Script Structure
 * Running and Testing
 
-**Installing Percy and Puppeteer**\
+**Create a New Project in Percy**
+
+Sign in to the Percy dashboard in BrowserStack and create a new project. Under **Project settings** you will find the Percy API token. Add the token to your system's .zshrc file:
+```
+export PERCY_TOKEN="<your token here>"
+```
+
+**Install Packages**
+
 Install the Percy/Puppeteer SDK in the project theme:
 ```
 $ npm install --save-dev @percy/cli @percy/puppeteer
 ```
-
-**Optional Packages**\
 Additional packages may be required to optimize the testing process. For example, lazy loaded images may not be captured in the screenshots unless the page is scrolled. We can install the [scroll-to-bottomjs](https://www.npmjs.com/package/scroll-to-bottomjs) package which will allow us to add scrolling with Puppeteer before the screenshots are taken.
 ```
 npm install scroll-to-bottomjs
 ```
+**Configuration**
 
-**Configuration**\
-Create a JavaScript file in the root of the theme or inside a tests folder. This is where we'll write a script for testing.
+Once the project has been linked to Percy and the required packages are installed, we then need to create the script that will run the tests.
+Create a new JavaScript file in the root of the theme or inside a tests folder.
+
+Below is an example of how you may write a few tests for news.colby.edu.
+
+```
+const puppeteer = require('puppeteer');
+const percySnapshot = require('@percy/puppeteer');
+const scrollToBottom = require('scroll-to-bottomjs');
+
+(async () => {
+  const browser = await puppeteer.launch({ headless: false });
+
+  const scrollOptions = {
+    frequency: 100,
+    timing: 200, // milliseconds
+  };
+
+  // Test Page
+  const testPage = await browser.newPage();
+  await testPage.goto('https://news.lndo.site/story/news-release-test-story/');
+
+  await testPage.evaluate(scrollToBottom, scrollOptions);
+
+  await percySnapshot(testPage, 'Snapshot of test page', {
+    percyCSS: `.relatedSection { display:none; } .highlightsSection { display: none; } .read-time { display: none; }`,
+  });
+
+  // Main Menu
+  const homePage = await browser.newPage();
+  await homePage.goto('https://news.lndo.site/');
+
+  await homePage.waitForSelector('.open-menu');
+  await homePage.click('.open-menu');
+
+  const mainMenuSelector = '#main-menu';
+  await homePage.waitForSelector(mainMenuSelector);
+
+  await percySnapshot(homePage, 'Snapshot of main menu', {
+    scope: mainMenuSelector,
+  });
+
+  // Newsletter Page
+  const newsletterPage = await browser.newPage();
+
+  await newsletterPage.goto('https://news.lndo.site/newsletter/');
+
+  await percySnapshot(newsletterPage, 'Snapshot of newsletter page');
+
+  await browser.close();
+})();
+
+```
+
+***
+
+**Here's a breakdown of the script:**
+
+At the top of the file, we require the dependencies.
+
+```
+const puppeteer = require('puppeteer');
+const percySnapshot = require('@percy/puppeteer');
+const scrollToBottom = require('scroll-to-bottomjs');
+```
+
+We then write an asynchronous function that will contain the logic for handling the screenshots for each specified page. Within this function, we define two variables: `browser` and `scrollOptions`.
+
+```
+(async () => {
+  const browser = await puppeteer.launch({ headless: false });
+
+  const scrollOptions = {
+    frequency: 100,
+    timing: 200, // milliseconds
+  };
+......
+```
+The `browser` variable is initializing Puppeteer. We are also passing an optional argument `headless: false` which causes a browser window to open up when Puppeteer runs. By doing so, you will see what Puppeteer is doing directly in the browser as the script is running.
+
+The `scrollOptions` variable is an object with two properties (frequency and timing) that we have set with specific measurements.
 
 
+Next we write our first test for a post on News for "Test Page".
 
+```
+  // Test Page
+  const testPage = await browser.newPage();
+  await testPage.goto('https://news.lndo.site/story/news-release-test-story/');
 
+  await testPage.evaluate(scrollToBottom, scrollOptions);
 
+  await percySnapshot(testPage, 'Snapshot of test page', {
+    percyCSS: `.relatedSection { display:none; } .highlightsSection { display: none; } .read-time { display: none; }`,
+  });
+......
+```
+Here we define `testPage` as await [browser.newPage()](https://pptr.dev/api/puppeteer.browser.newpage/), which creates a new browser tab or page and returns a Page instance, allowing you to interact with and control the page.
 
+We then call the [goto](https://pptr.dev/api/puppeteer.page.goto/) method on `testPage` and pass in the url that we want the browser to navigate to. In this case it's `https://news.lndo.site/story/news-release-test-story/`. We are using the local environment (Lando) url.
 
+On the next line, we invoke the [evaluate](https://pptr.dev/guides/evaluate-javascript) method on `testPage` and pass in two arguments: `scrollToBottom` which is the scrolling library we required, and `scrollOptions` which is the object containing the scrolling properties we defined earlier.
 
+Lastly, we call the [percySnapshot](https://www.browserstack.com/docs/percy/take-percy-snapshots/snapshots-via-scripts#percy-snapshot-method) method which requires the driver and a name for the snapshot as parameters. You may optionally pass in OPTIONS as a third argument (which we are doing in this example). In the example, we provide an optional percyCSS argument and target specific elements that we want to set to `display: none`. By doing so, we are able to hide those dynamic elements when the screenshot is taken.
 
+In the next block of code, we have our second test, which is for the main menu on the News site. For this test, instead of scrolling the page, we perform a click action to open up the main menu before taking the snapshot.
+```
+  // Main Menu
+  const homePage = await browser.newPage();
+  await homePage.goto('https://news.lndo.site/');
+
+  await homePage.waitForSelector('.open-menu');
+  await homePage.click('.open-menu');
+
+  const mainMenuSelector = '#main-menu';
+  await homePage.waitForSelector(mainMenuSelector);
+
+  await percySnapshot(homePage, 'Snapshot of main menu', {
+    scope: mainMenuSelector,
+  });
+......
+```
+As with the previous test, we also call the `browser.newPage` method here. In this case, defined as 'homePage`.
+
+We then call the `goto` method to navigate to the News homepage.
+
+Then in the next two lines of code we perform the click action.
+
+First we invoke the [waitForSelector() method](https://pptr.dev/api/puppeteer.page.waitforselector/#parameters) which will return the method immediately if the selector passed to it is rendered. If not, it will wait. In this case we pass in the `.open-menu` selector.
+
+Then we invoke the [click()](https://pptr.dev/api/puppeteer.page.click/) method on `homePage` and pass in the selector. This will perform a mouse click event on the first element with a class of `.open-menu`.
+
+Lastly we assign the `#main-menu` selector as `mainMenuSelector` and wait for it to render. Then we call the `percySnapshot` method to take the snapshot. We pass an OPTIONS argument - mainMenuSelector as the scope. This will limit the scope of the snapshot to encapsulate only the main menu.
+
+Finally, the last block of code is the test for the "Newsletter Page" and the end of the async function.
+```
+  // Newsletter Page
+  const newsletterPage = await browser.newPage();
+
+  await newsletterPage.goto('https://news.lndo.site/newsletter/');
+
+  await percySnapshot(newsletterPage, 'Snapshot of newsletter page');
+
+  await browser.close();
+})();
+```
+This block is similar to the previous two tests, except we don't pass any options to the `percySnapshot` method.
