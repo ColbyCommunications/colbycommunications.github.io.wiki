@@ -15,7 +15,7 @@ Secrets like API keys and other tokens should not be stored in the code. Instead
 Platform.sh (if using) has a way to add variables through the project UI. For instructions on how variables work, visit [https://docs.platform.sh/development/variables.html](https://docs.platform.sh/development/variables.html).
 
 ## **Code Reuse**
-To keep code modular, we should try to break functionality out into reusable components wherever possible. The type of component may vary depending on context. For example, we may choose to use JS in some contexts and PHP in others.
+To keep code modular, we should try to break functionality out into reusable components wherever and whenever possible. The type of component may vary depending on context. For example, we may choose to use JS in some contexts and PHP in others.
 
 ## **Quality Assurance, Manual & Automated Testing**
 Quality assurance testing, manual and/or automated, is to be done on each new feature, bug fixes, and updates of any kind (dependency/plugin/theme).
