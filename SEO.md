@@ -113,6 +113,7 @@ Example:
 
 ### Adding Meta Tags with Yoast
 
+
 ## Sitemaps
 A sitemap is a file or a webpage that provides a structured list of all the pages and content on a website. It serves as a blueprint, helping both users and search engines navigate and understand the site’s structure. There are two types of sitemaps: XML sitemaps and HTML sitemaps.
 
@@ -121,6 +122,8 @@ An XML Sitemap is a file that lists the URLs of a website, allowing search engin
 
 #### Configuring XML Sitemaps with Yoast
 We can leverage Yoast to keep our XML sitemaps up to date in real-time.
+
+The XML sitemap can be enabled in the Yoast plugin settings. You can toggle which content types you want to show in the XML sitemap, such as posts and pages.
 
 ### HTML Sitemaps
 An HTML Sitemap is a webpage that lists the pages of a website in a structured format, providing a clear overview for users. It helps visitors navigate the site and find content easily.
