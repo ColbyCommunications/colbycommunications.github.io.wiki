@@ -236,7 +236,7 @@ Headings are used to create a hierarchy of content on a webpage. They range from
 * Provide structure and context to the content.
 * Help users and search engines understand the main topics and subtopics on the page.
 
-Headings must be used hierarchically, so that the first heading on the page is an `<h1>` tag, followed by an '<h2>` etc. Using headings out of order will negatively impact accessibility and scores.
+Headings must be used hierarchically, so that the first heading on the page is an `<h1>` tag, followed by an `<h2>` etc. Using headings out of order will negatively impact accessibility and scores.
 
 ### HTML Semantic Tags for Structure
 HTML semantic tags for structure define the main sections and layout of a webpage. They help in organizing content in a logical manner.
