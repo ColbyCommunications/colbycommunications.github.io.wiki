@@ -111,6 +111,14 @@ Example:
   </html>
 ```
 
+## Structured Data
+
+Example:
+
+```
+<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.colby.edu/","url":"https://www.colby.edu/","name":"Colby College | Waterville, Maine","isPartOf":{"@id":"https://www.colby.edu/#website"},"datePublished":"2022-10-19T16:18:32+00:00","dateModified":"2024-06-28T16:39:35+00:00","description":"Colby is a private liberal arts college that offers an undergraduate-focused learning environment with a breadth of programs and unparalleled opportunities for addressing the world’s most complex challenges.","breadcrumb":{"@id":"https://www.colby.edu/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.colby.edu/"]}]},{"@type":"BreadcrumbList","@id":"https://www.colby.edu/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://www.colby.edu/#website","url":"https://www.colby.edu/","name":"Colby College","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.colby.edu/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"}]}</script>
+```
+
 ## Sitemaps
 A sitemap is a file or a webpage that provides a structured list of all the pages and content on a website. It serves as a blueprint, helping both users and search engines navigate and understand the site’s structure. There are two types of sitemaps: XML sitemaps and HTML sitemaps.
 
