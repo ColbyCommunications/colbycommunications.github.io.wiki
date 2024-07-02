@@ -347,13 +347,13 @@ When writing text with html, the `<p>` tag is used to denote a paragraph. You ca
 `<strong>`
 * Indicates strong importance or emphasis on text, typically rendered in bold.
 
-**Example:**
+**Example:**\
 `<p>This is <strong>very important</strong> information.</p>`
 
 `<em>`
 * Denotes emphasized text, typically rendered in italics.
 
-**Example:**
+**Example:**\
 `<p>Please <em>read carefully</em> before proceeding.</p>`
 
 `<mark>`
