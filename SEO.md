@@ -140,6 +140,8 @@ Example:
 
 Using an SEO plugin will automatically generate structured data, however, it may need to be fine-tuned for your particular use case.
 
+Google's developer docs on structured data can be found here: https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data.
+
 ## Sitemaps
 A sitemap is a file or a webpage that provides a structured list of all the pages and content on a website. It serves as a blueprint, helping both users and search engines navigate and understand the site’s structure. There are two types of sitemaps: XML sitemaps and HTML sitemaps.
 
