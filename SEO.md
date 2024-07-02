@@ -198,6 +198,7 @@ A 404 error occurs when a requested page is not found on the server. This can ha
 * Broken links leading to 404 errors waste crawl budget and may lower the perceived quality of your site by search engines.
 
 **Redirect Strategy**
+
 When managing 404 errors, the primary goal is to redirect users and search engines to relevant content to preserve link equity and improve user experience.
 
 * Redirect to a page with similar or related content. This maintains relevance and helps users find what they are looking for.
