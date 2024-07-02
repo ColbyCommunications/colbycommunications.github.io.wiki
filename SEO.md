@@ -155,7 +155,7 @@ Google uses HTTPS as a ranking signal, so secure sites may have a ranking advant
 Improves user trust and security, potentially increasing click-through rates and engagement.
 Mixed content issues (HTTP content on an HTTPS page) can negatively impact user experience and SEO.
 
-Redirect Strategy:
+##### Redirect Strategy:
 
 Implement 301 redirects from all HTTP URLs to their HTTPS counterparts to ensure the entire site is secure and to consolidate SEO value.
 
@@ -166,7 +166,7 @@ Crosslinking involves linking pages within the same website to each other. This 
 * Helps distribute page authority (link equity) throughout the site.
 * Can improve the ranking of pages by associating them with relevant anchor text and context.
 
-Redirect Strategy:
+##### Redirect Strategy:
 
 When a URL changes, update all crosslinks to use 301 redirects to the new URL to maintain link equity and ensure seamless user navigation.
 
@@ -176,7 +176,7 @@ Orphaned URLs are pages on a website that are not linked to from any other page 
 It is difficult for search engines to discover and index orphaned pages, reducing their visibility in search results.
 May lead to poor user experience if valuable content is hidden and not easily accessible.
 
-Redirect Strategy:
+##### Redirect Strategy:
 
 Identify and use 301 redirects for orphaned URLs to relevant existing pages, integrating their content where appropriate.
 
