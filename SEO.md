@@ -146,7 +146,7 @@ Usage: Use when permanently moving content, merging duplicate pages, or changing
 SEO Impact: Transfers the SEO value from the old URL to the new one, helping to maintain search engine rankings and link equity.
 Best Practices:
 
-###### Redirect Strategy
+##### Redirect Strategy
 * Use 301 redirects for permanent changes to ensure SEO benefits are retained.
 * Use 302 redirects for temporary changes to prevent loss of SEO value from the original URL.
 
