@@ -8,7 +8,7 @@ Hosting in the cloud through a provider like [platform.sh](https://platform.sh/)
 
 ## Cloudflare Pages
 
-[Cloudflare pages](https://developers.cloudflare.com/pages/) provides us with a way to host various sites that don't require a CMS or database.
+[Cloudflare Pages](https://developers.cloudflare.com/pages/) provides us with a way to host various sites that don't require a CMS or database.
 
 ## SquareSpace
 
