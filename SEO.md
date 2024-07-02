@@ -149,7 +149,15 @@ Best Practices:
 * Use 302 redirects for temporary changes to prevent loss of SEO value from the original URL.
 
 #### Trailing Slash Mismatch
+Trailing slash mismatch occurs when URLs with and without a trailing slash (e.g., /page/ and /page) are treated as separate URLs by search engines.
 
+* Can lead to duplicate content issues if search engines index both versions.
+* May split link equity between the two versions, reducing overall page authority.
+
+##### Redirect Strategy
+* Use 301 redirects to ensure that all non-preferred versions of URLs redirect to the preferred version. For example, if using urls without a trailing slash, implement 301 redirects from /page/ to /page.
+* Ensure all internal links point to the preferred URL format to avoid unnecessary redirects and potential loss of link equity.
+* Ensure that the XML sitemap lists URLs in the preferred format only. This aids search engines in indexing the correct versions of your pages.
 
 #### HTTP to HTTPS
 Google uses HTTPS as a ranking signal, so secure sites may have a ranking advantage.
