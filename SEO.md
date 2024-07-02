@@ -118,16 +118,24 @@ Example:
 
 ```
 <script type="application/ld+json" class="yoast-schema-graph">{
-&nbsp;"@context":"https://schema.org",
-&nbsp;"@graph":[{
-&nbsp;&nbsp;"@type":"WebPage",
-&nbsp;&nbsp;"@id":"https://www.colby.edu/",
-&nbsp;&nbsp;"url":"https://www.colby.edu/",
-&nbsp;&nbsp;"name":"Colby College | Waterville, Maine",
-&nbsp;&nbsp;"isPartOf":{
-&nbsp;&nbsp;&nbsp;"@id":"https://www.colby.edu/#website"},
-&nbsp;&nbsp;"datePublished":"2022-10-19T16:18:32+00:00",
-&nbsp;&nbsp;"dateModified":"2024-06-28T16:39:35+00:00","description":"Colby is a private liberal arts college that offers an undergraduate-focused learning environment with a breadth of programs and unparalleled opportunities for addressing the world’s most complex challenges.","breadcrumb":{"@id":"https://www.colby.edu/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.colby.edu/"]}]},{"@type":"BreadcrumbList","@id":"https://www.colby.edu/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://www.colby.edu/#website","url":"https://www.colby.edu/","name":"Colby College","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.colby.edu/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"}]}</script>
+ "@context":"https://schema.org",
+ "@graph":[{
+  "@type":"WebPage",
+  "@id":"https://www.colby.edu/",
+  "url":"https://www.colby.edu/",
+  "name":"Colby College | Waterville, Maine",
+  "isPartOf":{
+   "@id":"https://www.colby.edu/#website"},
+  "datePublished":"2022-10-19T16:18:32+00:00",
+  "dateModified":"2024-06-28T16:39:35+00:00",
+  "description":"Colby is a private liberal arts college that offers an undergraduate-focused learning environment with a breadth of programs and unparalleled opportunities for addressing the world’s most complex challenges.",
+  "breadcrumb":{
+   "@id":"https://www.colby.edu/#breadcrumb"},
+  "inLanguage":"en-US",
+  "potentialAction":[{
+   "@type":"ReadAction",
+   "target":["https://www.colby.edu/"]}]},
+   {"@type":"BreadcrumbList","@id":"https://www.colby.edu/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://www.colby.edu/#website","url":"https://www.colby.edu/","name":"Colby College","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.colby.edu/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"}]}</script>
 ```
 
 ## Sitemaps
