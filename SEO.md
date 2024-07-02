@@ -146,7 +146,7 @@ Usage: Use when permanently moving content, merging duplicate pages, or changing
 SEO Impact: Transfers the SEO value from the old URL to the new one, helping to maintain search engine rankings and link equity.
 Best Practices:
 
-##### Redirect Strategy
+**Redirect Strategy**
 * Use 301 redirects for permanent changes to ensure SEO benefits are retained.
 * Use 302 redirects for temporary changes to prevent loss of SEO value from the original URL.
 
@@ -156,7 +156,7 @@ Trailing slash mismatch occurs when URLs with and without a trailing slash (e.g.
 * Can lead to duplicate content issues if search engines index both versions.
 * May split link equity between the two versions, reducing overall page authority.
 
-##### Redirect Strategy
+**Redirect Strategy**
 * Use 301 redirects to ensure that all non-preferred versions of URLs redirect to the preferred version. For example, if using urls without a trailing slash, implement 301 redirects from /page/ to /page.
 * Ensure all internal links point to the preferred URL format to avoid unnecessary redirects and potential loss of link equity.
 * Ensure that the XML sitemap lists URLs in the preferred format only. This aids search engines in indexing the correct versions of your pages.
@@ -166,7 +166,7 @@ Google uses HTTPS as a ranking signal, so secure sites may have a ranking advant
 Improves user trust and security, potentially increasing click-through rates and engagement.
 Mixed content issues (HTTP content on an HTTPS page) can negatively impact user experience and SEO.
 
-##### Redirect Strategy:
+**Redirect Strategy:**
 
 Implement 301 redirects from all HTTP URLs to their HTTPS counterparts to ensure the entire site is secure and to consolidate SEO value.
 
@@ -177,7 +177,7 @@ Crosslinking involves linking pages within the same website to each other. This 
 * Helps distribute page authority (link equity) throughout the site.
 * Can improve the ranking of pages by associating them with relevant anchor text and context.
 
-##### Redirect Strategy:
+**Redirect Strategy:**
 
 When a URL changes, update all crosslinks to use 301 redirects to the new URL to maintain link equity and ensure seamless user navigation.
 
@@ -187,7 +187,7 @@ Orphaned URLs are pages on a website that are not linked to from any other page 
 It is difficult for search engines to discover and index orphaned pages, reducing their visibility in search results.
 May lead to poor user experience if valuable content is hidden and not easily accessible.
 
-##### Redirect Strategy:
+**Redirect Strategy:**
 
 Identify and use 301 redirects for orphaned URLs to relevant existing pages, integrating their content where appropriate.
 
