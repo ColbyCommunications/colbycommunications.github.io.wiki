@@ -426,6 +426,9 @@ When writing text with html, the `<p>` tag is used to denote a paragraph. You ca
 `<p>To print "Hello, World!" in Python, use <code>print("Hello, World!")</code>.</p>`
 
 ## Google Search Console
+GSC is Google's tool for analyzing and managing your site's search results, performance, and site maps.
+
+Colby's GSC account is [here](https://search.google.com/search-console?resource_id=sc-domain%3Acolby.edu).
 
 ## Google Publisher Center
 
