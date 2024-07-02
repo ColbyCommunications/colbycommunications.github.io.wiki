@@ -192,6 +192,18 @@ May lead to poor user experience if valuable content is hidden and not easily ac
 Identify and use 301 redirects for orphaned URLs to relevant existing pages, integrating their content where appropriate.
 
 ### 404s
+A 404 error occurs when a requested page is not found on the server. This can happen due to broken links, deleted pages, or incorrect URLs.
+
+* Frequent 404 errors can negatively impact user experience and site crawlability.
+* Broken links leading to 404 errors waste crawl budget and may lower the perceived quality of your site by search engines.
+
+**Redirect Strategy**
+When managing 404 errors, the primary goal is to redirect users and search engines to relevant content to preserve link equity and improve user experience.
+
+* Redirect to a page with similar or related content. This maintains relevance and helps users find what they are looking for.
+* As a last resort, redirect to the homepage. However, this should be avoided if a more relevant page exists.
+* Remove internal links that 404
+* For external links, use 301 redirects to similar pages or remove them from the site
 
 ## HTML Semantic Tags
 ### HTML Semantic Tags for Structure
