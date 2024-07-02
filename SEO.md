@@ -229,6 +229,15 @@ HTML semantic tags are elements that provide meaning to the content they enclose
 * Improve SEO by providing clear, meaningful structure to the webpage content.
 * Facilitate better user experience and accessibility for assistive technologies.
 
+### HTML Semantic Tags for Headings
+Headings are used to create a hierarchy of content on a webpage. They range from `<h1>` to `<h6>`, with `<h1>` being the most important and `<h6>` the least.
+
+**Purpose:**
+* Provide structure and context to the content.
+* Help users and search engines understand the main topics and subtopics on the page.
+
+Headings must be used hierarchically, so that the first heading on the page is an `<h1>` tag, followed by an '<h2>` etc. Using headings out of order will negatively impact accessibility and scores.
+
 ### HTML Semantic Tags for Structure
 HTML semantic tags for structure define the main sections and layout of a webpage. They help in organizing content in a logical manner.
 
@@ -294,7 +303,46 @@ HTML semantic tags for structure define the main sections and layout of a webpag
 </article>
 ```
 
+`<section>`
+* Groups related content together, typically with a heading.
+* Used for thematic grouping of content.
+
+**Example:**
+```
+<section>
+  <h2>Our Services</h2>
+  <p>Details about services offered...</p>
+</section>
+```
+
+`<aside>`
+* Represents content that is tangentially related to the main content.
+* Often used for sidebars, callout boxes, or advertisements.
+
+**Example:**
+```
+<aside>
+  <h3>Related Articles</h3>
+  <ul>
+    <li><a href="#">Article 1</a></li>
+    <li><a href="#">Article 2</a></li>
+  </ul>
+</aside>
+```
+
+`<footer>`
+* Contains footer content such as author information, copyright, links to terms of service, etc.
+* Can be used for both page-level and section-level footers.
+
+**Example:**
+```
+<footer>
+  <p>&copy; 2024 Company Name. All rights reserved.</p>
+</footer>
+```
+
 ### HTML Semantic Tags for Text
+
 
 ## Google Search Console
 
