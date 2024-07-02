@@ -348,51 +348,37 @@ When writing text with html, the `<p>` tag is used to denote a paragraph. You ca
 * Indicates strong importance or emphasis on text, typically rendered in bold.
 
 **Example:**
-```
-<p>This is <strong>very important</strong> information.</p>
-```
+`<p>This is <strong>very important</strong> information.</p>`
 
 `<em>`
 * Denotes emphasized text, typically rendered in italics.
 
 **Example:**
-```
-<p>Please <em>read carefully</em> before proceeding.</p>
-
-```
+`<p>Please <em>read carefully</em> before proceeding.</p>`
 
 `<mark>`
 * Highlights text for reference or emphasis, typically rendered with a yellow background.
 
 **Example:**
-```
-<p>The deadline is <mark>July 15th</mark>.</p>
-
-```
+`<p>The deadline is <mark>July 15th</mark>.</p>`
 
 `<abbr>`
 * Represents an abbreviation or acronym, providing the full description in the `title` attribute.
 
 **Example:**
-```
-<p>The <abbr title="World Health Organization">WHO</abbr> released new guidelines.</p>
-```
+`<p>The <abbr title="World Health Organization">WHO</abbr> released new guidelines.</p>`
 
 `<cite>`
 * Denotes a reference to a creative work, such as a book, article, or song.
 
 **Example:**
-```
-<p>The book <cite>The Great Gatsby</cite> was published in 1925.</p>
-```
+`<p>The book <cite>The Great Gatsby</cite> was published in 1925.</p>`
 
 `<q>`
 * Indicates a short inline quotation, often rendered with quotation marks.
 
 **Example:**
-```
-<p>She said, <q>I'm excited about the project.</q></p>
-```
+`<p>She said, <q>I'm excited about the project.</q></p>`
 
 `<blockquote>`
 * Represents a longer quotation from another source, usually rendered as an indented block.
@@ -409,9 +395,7 @@ When writing text with html, the `<p>` tag is used to denote a paragraph. You ca
 * Defines a fragment of computer code, typically rendered in a monospace font.
 
 **Example:**
-```
-<p>To print "Hello, World!" in Python, use <code>print("Hello, World!")</code>.</p>
-```
+`<p>To print "Hello, World!" in Python, use <code>print("Hello, World!")</code>.</p>`
 
 ## Google Search Console
 
