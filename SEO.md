@@ -342,7 +342,76 @@ HTML semantic tags for structure define the main sections and layout of a webpag
 ```
 
 ### HTML Semantic Tags for Text
+When writing text with html, the `<p>` tag is used to denote a paragraph. You can use additional semantic HTML tags to provide clarity and emphasis within these paragraphs and other tags to provide cues visually and improve accessibility for screen readers. 
 
+`<strong>`
+* Indicates strong importance or emphasis on text, typically rendered in bold.
+
+**Example:**
+```
+<p>This is <strong>very important</strong> information.</p>
+```
+
+`<em>`
+* Denotes emphasized text, typically rendered in italics.
+
+**Example:**
+```
+<p>Please <em>read carefully</em> before proceeding.</p>
+
+```
+
+`<mark>`
+* Highlights text for reference or emphasis, typically rendered with a yellow background.
+
+**Example:**
+```
+<p>The deadline is <mark>July 15th</mark>.</p>
+
+```
+
+`<abbr>`
+* Represents an abbreviation or acronym, providing the full description in the `title` attribute.
+
+**Example:**
+```
+<p>The <abbr title="World Health Organization">WHO</abbr> released new guidelines.</p>
+```
+
+`<cite>`
+* Denotes a reference to a creative work, such as a book, article, or song.
+
+**Example:**
+```
+<p>The book <cite>The Great Gatsby</cite> was published in 1925.</p>
+```
+
+`<q>`
+* Indicates a short inline quotation, often rendered with quotation marks.
+
+**Example:**
+```
+<p>She said, <q>I'm excited about the project.</q></p>
+```
+
+`<blockquote>`
+* Represents a longer quotation from another source, usually rendered as an indented block.
+
+**Example:**
+```
+<blockquote>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  <footer>- Author Name</footer>
+</blockquote>
+```
+
+`<code>`
+* Defines a fragment of computer code, typically rendered in a monospace font.
+
+**Example:**
+```
+<p>To print "Hello, World!" in Python, use <code>print("Hello, World!")</code>.</p>
+```
 
 ## Google Search Console
 
