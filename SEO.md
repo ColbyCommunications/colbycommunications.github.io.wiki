@@ -429,4 +429,5 @@ When writing text with html, the `<p>` tag is used to denote a paragraph. You ca
 
 ## Google Publisher Center
 
-## Bing News PubHub
+## Bing Webmaster Tools
+### News PubHub
