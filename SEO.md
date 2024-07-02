@@ -133,13 +133,13 @@ Proper configuration and regular checks of the robots.txt file are essential to 
 ### Redirects
 
 #### Temporary vs Permanent Redirects
-##### Temporary Redirects (302):
+**Temporary Redirects (302):**
 
 Purpose: Used when a URL is temporarily moved to another location. It tells search engines that the change is not permanent and that they should continue to index and rank the original URL.
 Usage: Ideal for short-term campaigns, A/B testing, or when content is temporarily unavailable.
 SEO Impact: Does not transfer the SEO value (link equity) of the original URL to the new one. Search engines may continue to index the original URL.
 
-##### Permanent Redirects (301):
+**Permanent Redirects (301):**
 
 Purpose: Indicates that a URL has been permanently moved to a new location. It tells search engines to update their index and transfer the ranking power to the new URL.
 Usage: Use when permanently moving content, merging duplicate pages, or changing domain names.
