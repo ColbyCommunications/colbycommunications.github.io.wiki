@@ -6,7 +6,7 @@ Since all on-premises hosting is owned and managed by Colby's ITS department, al
 
 Hosting in the cloud through a provider like [platform.sh](https://platform.sh/) allows us to create web solutions outside of just WordPress to solve the College's unique web problems. We currently have a plan to migrate most of our public-facing web products to the cloud in single WordPress installations with special treatment given to institutions like (Goldfarb Center, Center for Arts and Humanities, etc.) and a few select applications for the Office of Communications like News/Now, Events and potentially Civil Discourse.
 
-## Cloudflare
+## Cloudflare Pages
 
 [Cloudflare pages](https://developers.cloudflare.com/pages/) provides us with a way to host various sites that don't require a CMS or database.
 
