@@ -24,6 +24,6 @@ Quality assurance testing, manual and/or automated, is to be done on each new fe
 * **Developer**
   * Developer documentation should include all the instructions that a developer needs in order to use a feature or piece of software. Examples of this can be installation instructions, examples of function calls and arguments, component props, changelogs, general usage examples. Comprehensive developer documentation should be completed before a feature is released, ideally. Developer documentation should be stored in a readme alongside the code in GitHub.
 * **User**
-  * User documentation includes all usage instructions for editors and other non-technical administrators in order for them to use a particular feature inside content or a CMS. User documentation is to be stored on another site, like Google Drive, and then linked to.
+  * User documentation includes all usage instructions for editors and other non-technical administrators in order for them to use a particular feature inside content or a CMS. User documentation is to be stored on another site, like Google Drive or Storybook, and then linked to.
 
 
