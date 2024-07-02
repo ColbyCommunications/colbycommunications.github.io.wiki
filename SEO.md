@@ -111,9 +111,6 @@ Example:
   </html>
 ```
 
-### Adding Meta Tags with Yoast
-
-
 ## Sitemaps
 A sitemap is a file or a webpage that provides a structured list of all the pages and content on a website. It serves as a blueprint, helping both users and search engines navigate and understand the site’s structure. There are two types of sitemaps: XML sitemaps and HTML sitemaps.
 
