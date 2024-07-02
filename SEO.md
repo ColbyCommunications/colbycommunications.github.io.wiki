@@ -138,6 +138,8 @@ Example:
    {"@type":"BreadcrumbList","@id":"https://www.colby.edu/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://www.colby.edu/#website","url":"https://www.colby.edu/","name":"Colby College","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.colby.edu/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"}]}</script>
 ```
 
+Using an SEO plugin will automatically generate structured data, however, it may need to be fine-tuned for your particular use case.
+
 ## Sitemaps
 A sitemap is a file or a webpage that provides a structured list of all the pages and content on a website. It serves as a blueprint, helping both users and search engines navigate and understand the site’s structure. There are two types of sitemaps: XML sitemaps and HTML sitemaps.
 
