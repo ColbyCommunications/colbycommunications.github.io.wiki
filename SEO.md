@@ -115,8 +115,17 @@ Example:
 
 ## Sitemaps
 ### XML Sitemaps
+An XML Sitemap is a file that lists the URLs of a website, allowing search engines to crawl and index the site more efficiently. It provides metadata about each URL, such as the last update, change frequency, and importance relative to other URLs on the site. If a site has an XML sitemap, it can usually be accessed with /sitemap.xml in the url.
+
 #### Configuring XML Sitemaps with Yoast
+We can leverage Yoast to keep our XML sitemaps up to date in real-time.
+
 ### HTML Sitemaps
+An HTML Sitemap is a webpage that lists the pages of a website in a structured format, providing a clear overview for users. It helps visitors navigate the site and find content easily.
+
+* HTML sitemaps should be user friendly and easily accessible through the front-end of the site. Usually through a link in the footer.
+* The HTML sitemap should include all important pages and should be regularly updated.
+* The HTML sitemap should not contain duplicate content.
 
 ## Robots.txt
 A [robots.txt file](https://developers.google.com/search/docs/crawling-indexing/robots/intro) is a text file placed in the root directory of a website that serves as a set of instructions for search engine crawlers. It tells search engines which pages or sections of the website they are allowed to crawl and index, and which ones should be excluded.
