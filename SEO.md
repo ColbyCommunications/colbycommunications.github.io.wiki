@@ -359,25 +359,25 @@ When writing text with html, the `<p>` tag is used to denote a paragraph. You ca
 `<mark>`
 * Highlights text for reference or emphasis, typically rendered with a yellow background.
 
-**Example:**
+**Example:**\
 `<p>The deadline is <mark>July 15th</mark>.</p>`
 
 `<abbr>`
 * Represents an abbreviation or acronym, providing the full description in the `title` attribute.
 
-**Example:**
+**Example:**\
 `<p>The <abbr title="World Health Organization">WHO</abbr> released new guidelines.</p>`
 
 `<cite>`
 * Denotes a reference to a creative work, such as a book, article, or song.
 
-**Example:**
+**Example:**\
 `<p>The book <cite>The Great Gatsby</cite> was published in 1925.</p>`
 
 `<q>`
 * Indicates a short inline quotation, often rendered with quotation marks.
 
-**Example:**
+**Example:**\
 `<p>She said, <q>I'm excited about the project.</q></p>`
 
 `<blockquote>`
@@ -394,7 +394,7 @@ When writing text with html, the `<p>` tag is used to denote a paragraph. You ca
 `<code>`
 * Defines a fragment of computer code, typically rendered in a monospace font.
 
-**Example:**
+**Example:**\
 `<p>To print "Hello, World!" in Python, use <code>print("Hello, World!")</code>.</p>`
 
 ## Google Search Console
