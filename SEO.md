@@ -112,6 +112,7 @@ Example:
 ```
 
 ## Structured Data
+Structured data is JSON data that uses Schema.org rules that allows Google to quickly glean information about a webpage without needing to scrape and interpret the page. Think of it as distilling down all the salient points of a particular web page and delivering it to Google Bot.
 
 Example:
 
