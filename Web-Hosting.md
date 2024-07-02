@@ -10,5 +10,11 @@ Hosting in the cloud through a provider like [platform.sh](https://platform.sh/)
 
 SquareSpace is used for highly visual, high impact sites with very tight timelines and lots of approvers.
 
+## Cloudflare
+
+Our primary method of hosting standalone sites and pages that don't require a CMS or database is through [Cloudflare pages](https://developers.cloudflare.com/pages/).
+
+
+
 ## Sunsetting a site
 When a site is sunset, we must notify ITS so they can remove the DNS record for that site. If a DNS record is not managed correctly, we could be vulnerable to following site takeover attack: https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/10-Test_for_Subdomain_Takeover. 
