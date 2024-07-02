@@ -221,7 +221,79 @@ When managing 404 errors, the primary goal is to redirect users and search engin
 * For external links, use 301 redirects to similar pages or remove them from the site
 
 ## HTML Semantic Tags
+HTML semantic tags are elements that provide meaning to the content they enclose. These tags describe the role and purpose of the enclosed content, helping both browsers and search engines understand the structure and context of the webpage.
+
+**Purpose:**
+
+* Enhance the readability and accessibility of the content for both users and search engines.
+* Improve SEO by providing clear, meaningful structure to the webpage content.
+* Facilitate better user experience and accessibility for assistive technologies.
+
 ### HTML Semantic Tags for Structure
+HTML semantic tags for structure define the main sections and layout of a webpage. They help in organizing content in a logical manner.
+
+**Key Tags and Their Uses:**
+
+`<header>`
+* Represents introductory content or a set of navigational links.
+* Typically contains the site logo, title, and main navigation.
+
+**Example:**
+```
+<header>
+  <h1>Website Title</h1>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+```
+
+`<nav>`
+* Represents a section of the page intended for navigation links.
+* Usually contains the primary site navigation menu.
+
+**Example:**
+```
+<nav>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Portfolio</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+```
+
+`<main>`
+* Denotes the main content of the document. There should be only one <main> element per page.
+
+**Example:**
+```
+<main>
+  <article>
+    <h2>Article Title</h2>
+    <p>Article content goes here...</p>
+  </article>
+</main>
+```
+
+`<article>`
+* Represents a self-contained piece of content that can be independently distributed or reused.
+* Suitable for blog posts, news articles, or any independent content.
+
+**Example:**
+```
+<article>
+  <h2>Blog Post Title</h2>
+  <p>This is the content of the blog post.</p>
+</article>
+```
+
 ### HTML Semantic Tags for Text
 
 ## Google Search Console
