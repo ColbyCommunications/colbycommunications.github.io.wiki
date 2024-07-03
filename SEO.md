@@ -439,4 +439,3 @@ Colby's account is [here](https://publishercenter.google.com/?publication=CAowh_
 Like Google Search Console, Bing Webmaster Tools is Microsoft's tool for analyzing and managing your site's Bing search results.
 
 Colby's account is [here](https://www.bing.com/webmasters?tid=72794acc-5d7e-4363-97ee-c57a71692fe6)
-### News PubHub
