@@ -426,11 +426,14 @@ When writing text with html, the `<p>` tag is used to denote a paragraph. You ca
 `<p>To print "Hello, World!" in Python, use <code>print("Hello, World!")</code>.</p>`
 
 ## Google Search Console
-GSC is Google's tool for analyzing and managing your site's search results, performance, and site maps.
+GSC is Google's tool for analyzing and managing your site's search results, performance, and site maps. Every Colby site that goes live needs to be added to GSC with sitemap added. This will notify Google that we want this site crawled and indexed. It takes a few weeks for results to show on Google.
 
 Colby's GSC account is [here](https://search.google.com/search-console?resource_id=sc-domain%3Acolby.edu).
 
 ## Google Publisher Center
+GPC is how a site is registered as a Google News site. 
+
+Colby's account is [here](https://publishercenter.google.com/?publication=CAowh_L7Cg).
 
 ## Bing Webmaster Tools
 ### News PubHub
