@@ -483,7 +483,7 @@ npx percy exec -- node tests/percy.js
 ```
 Make sure that the path matches for your file.
 
-### Typical QA Process
+## Typical QA Process
 
 1. You have a new feature or site or concept ready for launch -- congrats!
 2. Set up the new code on a staging server and configure it as it would be live for testing
