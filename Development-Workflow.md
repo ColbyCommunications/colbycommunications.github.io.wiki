@@ -292,13 +292,6 @@ We are committed to writing accessible code. One way we can check our code again
 ### Google Lighthouse
 We use the Lighthouse tool inside of Chrome to check the quality of the pages we create. This tool can also be employed as a CI/CD tool.
 
-## WordPress On-Prem
-### Staging Server
-All features in development need to be tested by a QA person before release on our staging server, http://developer.colby.edu/.
-
-### Git for Release
-When we need to release new features, we use git. For our on-premises WordPress sites, this means ssh'ing into the server and doing our release with a `git checkout [tag]`. We always use tags for production releases because a tag represents a snapshot in time, and someone can't unknowingly do a `git pull` by accident.
-
 ## Visual Regression Testing
 
 **Visual Regression Testing** is a type of testing that focuses on identifying unintended visual changes in a web application's user interface (UI) or graphical elements. The goal is to detect any discrepancies or visual regressions between the current version of the UI and a baseline or reference version.
