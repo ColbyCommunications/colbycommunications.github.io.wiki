@@ -482,3 +482,13 @@ Run the script with the following command:
 npx percy exec -- node tests/percy.js
 ```
 Make sure that the path matches for your file.
+
+### Typical QA Process
+
+1. You have a new feature or site or concept ready for launch -- congrats!
+2. Set up the new code on a staging server and configure it as it would be live for testing
+3. Run through all _representative pages_ with your main browser and test all the features for each page. This should reveal any glaring issues. Pay attention to your browser and browser version as you won't need to test that browser/version combination again.
+4. Once glaring issues have been resolved, it's time for a full browser compatibility test of _representative pages_ with BrowserStack in accordance with our [Supported Browser Policy](https://github.com/ColbyCommunications/colbycommunications.github.io/wiki/Policies#browser-support).
+5. Regression testing - if you're releasing a new feature, we should run a visual regression test with Percy, AND test normal backend content administration. For backend administration, it's important to exhaustively test all the larger functions, like adding blocks, writing text, adding images, publishing/unpublishing, etc.
+6. Run automated tests - if the project has automated tests, those should be run/updated. As new features may impact the validity of tests, those tests should be kept up to date. If automated testing runs fail it could be because the proposed feature has affected the state of the app in an intended way, but either way, further investigation of test failure and test updating will need to take place.
+6. Google Lighthouse or an equivalent tool should be run to make sure web quality, performance, accessibility, and SEO best practices are being adhered to. During feature releases, it is good to run Lighthouse audits to confirm the new code didn't cause regressions in the performance, SEO, and accessibility scores.
