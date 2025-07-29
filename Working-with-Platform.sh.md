@@ -23,6 +23,9 @@ You can install the CLI to your machine by running `brew install platformsh/tap/
 **Note**: In order to keep your new repo with the upstream template, you'll need to pull changes from the upstream with the allow-unrelated-histories flag turned on.\
 `git pull upstream master --allow-unrelated-histories`
 
+### Colby.edu Stubbing Out Menus
+run the command: `wp menu create "Main Menu";wp menu create "Action Menu";wp menu create "Footer Menu";wp menu create "People Menu";wp menu create "Utility Menu"`
+
 ## Wordpress Multisite
 ### Multisite Set-up
 When it comes to setting up a multi-site, there are few extra edits we need to make in the site repo files before getting started. It's very important to do these steps in order.
