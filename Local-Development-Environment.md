@@ -33,6 +33,16 @@ To import a database into Lando, run `lando db-import [filename].sql` after the 
 
 The `lando start` command will generate some urls. Click on the secure URL that takes the format `[sitename].lndo.site` to see your locally deployed site.
 
+### .env
+You will probably need to add a `.env` file to the root of the site repo on your local. This file is not to be committed and should be ignored by `.gitignore`. A basic file looks like this:
+
+```.env
+PLATFORM_VARS={}
+
+```
+
+The `wp-config.php` file looks for a variable called `PLATFORM_VARS` so it needs to be present in order for the site to function locally.
+
 ### Making Changes to Code
 The Colby dependencies that Composer pulls in, plugins and/or themes, can be changed right in the in the site repo file tree. In fact, these are all git-enabled, so changes can be made and pushed to their respective repositories.
 
