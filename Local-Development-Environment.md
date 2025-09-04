@@ -58,4 +58,11 @@ If you change anything about the lando environment, ie `.lando.yaml` or `lando.e
 Then run a command like below:\
 `$ wp search-replace 'https://some-prod-site.edu' 'https://some.lndo.site' --all-tables`
 
+### Building Colby Theme Assets
+If you're working locally and you need work with JS/SCSS, you'll need to re-run webpack in order to see your changes. Use the following commands in the `colby-college-theme` or a related child theme:
 
+`yarn scripts:watch` - watches for changes in JS/SCSS files
+`scripts:build` - builds/compiles assets for production
+
+If you want to do a quick build for production and you're in the site root, you can run `node ./project/site_specific/scripts/dependencies-run-install-build.sh` to build everything the site needs.
+ 
