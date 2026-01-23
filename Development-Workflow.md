@@ -492,3 +492,19 @@ Make sure that the path matches for your file.
 5. Regression testing - if you're releasing a new feature, we should run a visual regression test with Percy, AND test normal backend content administration. For backend administration, it's important to exhaustively test all the larger functions, like adding blocks, writing text, adding images, publishing/unpublishing, etc.
 6. Run automated tests - if the project has automated tests, those should be run/updated. As new features may impact the validity of tests, those tests should be kept up to date. If automated testing runs fail it could be because the proposed feature has affected the state of the app in an intended way, but either way, further investigation of test failure and test updating will need to take place.
 6. Google Lighthouse or an equivalent tool should be run to make sure web quality, performance, accessibility, and SEO best practices are being adhered to. During feature releases, it is good to run Lighthouse audits to confirm the new code didn't cause regressions in the performance, SEO, and accessibility scores.
+
+### How to Run Routine Site Maintenance
+1. Make sure the [starter](https://github.com/ColbyCommunications/platformsh-wp-starter) is up-to-date. You'll probably need to find out what current versions of global composer packages are and up the versions [here](https://github.com/ColbyCommunications/platformsh-wp-starter/blob/master/project/global/composer.json)
+2. Make sure the siteMaintenance.sh file is in your dev root directory locally, where all your Colby site projects are located. You can find the script here: [https://github.com/ColbyCommunications/colby-scripts](https://github.com/ColbyCommunications/colby-scripts)
+3. Run the script with the command `./siteMaintenance.js`. It will go through the projects and run the maintenance script in each, pulling in the starter changes
+3. Unfortunately some of the sites continue to be slightly unique, so the script may throw errors, like for Admission for example. The maintenance script will automatically pull the starter and create a new maintenance branch in the site.
+4. Go through each site folder in git and push the new maintenance branch.
+5. After the new maintenance staging site builds successfully, go in and check to see if any of the site specific packages need to be upgraded. The best place to check for these are at `/wp/wp-admin/update-core.php`
+5b. Up the versions of the site specific packages in the site repo at `/project/site_specific/composer_requirements.json` and re-run `node scripts/composer_update.js` to pull in the changes to the main composer file in the root of the project. Re push
+6. After all deps are upgraded, go into the GH action and check to see if Percy and Cypress ran successfully. If they didn't, maintenance was not a success and we need to figure out why and remediate. Additionally, we need to check the Percy snapshots to see if any differences are found.
+7. After everything is looking good, create a new PR dev <- [maintenance branch] and review. You can even use Copilot as the reviewer as well.
+8. If everything looks good, merge. The maintenance branch will be deleted automatically.
+9. Then merge dev into master after you confirm everything looks good on dev.
+
+* FYI - if you encounter merge conflicts when merging, you may need to reconcile, however, in most cases, you should just accept the changes from the maintenance branch
+
