@@ -507,4 +507,5 @@ Make sure that the path matches for your file.
 9. Then merge dev into master after you confirm everything looks good on dev.
 
 * FYI - if you encounter merge conflicts when merging, you may need to reconcile, however, in most cases, you should just accept the changes from the maintenance branch
+* sometimes you may need to run `./node_modules/.bin/cypress run --config-file project/site_specific/config/cypress/cypress.config.js --spec project/global/tests/cypress/*` or similar to see why a cypress test is failing in the screenshots at `/cypress/screenshots` in your local site filesystem
 
