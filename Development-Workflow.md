@@ -508,4 +508,5 @@ Make sure that the path matches for your file.
 
 * FYI - if you encounter merge conflicts when merging, you may need to reconcile, however, in most cases, you should just accept the changes from the maintenance branch
 * sometimes you may need to run `./node_modules/.bin/cypress run --config-file project/site_specific/config/cypress/cypress.config.js --spec project/global/tests/cypress/*` or similar to see why a cypress test is failing in the screenshots at `/cypress/screenshots` in your local site filesystem
+* in the case of the Museum, we need to set up a new maintenance git branch in the frontend repo as well, with the same name as the backend. So for example, the new branch will be like `maintenance-06-3-2026`. The reason, is that there are test scripts in the Museum backend repo that assume there is a corresponding FE branch.  
 
