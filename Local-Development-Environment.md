@@ -72,4 +72,6 @@ To test pages with SAML auth on Lando, we need to have the following:
 1. A rule in the site's lando.env that points to the local config directory for SimpleSAML: `SIMPLESAMLPHP_CONFIG_DIR=/app/web/wp-content/themes/colby-college-theme/simplesaml-local`
 2. A folder named simplesaml-local with the data [here](https://drive.google.com/drive/folders/1Y0tzfvxTada4gP3TBLHLiDJ10kKvDqOm?usp=sharing).
 
+You should then be able to navigate to the url that's behind authentication as normal.
+
  
